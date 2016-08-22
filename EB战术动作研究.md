@@ -14,11 +14,11 @@ EB 也是一样。 在本文中， 抛砖引玉，给出几种战术动作分析
 
 #### 招式1：侧翼截击
 
-http://erlbattle.googlecode.com/files/KF1-CYJJ.png
+![image](https://raw.githubusercontent.com/jeffjzhang/erlbattle/master/doc/image/KF1-CYJJ.png)
 
 #### 招式2：正面迎击
 
-http://erlbattle.googlecode.com/files/KF2-ZMYJ.png
+![image](https://raw.githubusercontent.com/jeffjzhang/erlbattle/master/doc/image/KF2-ZMYJ.png)
 
 上图中列出了两种情况， T时刻，蓝方原地wait 状态，发现红方在T+2,或者T+1 将到达自己面前。 此时蓝方果断出刀。这一刀会在T+1被系统接收， T+3 生效。
 
